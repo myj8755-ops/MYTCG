@@ -1,0 +1,9 @@
+{
+  "name": "싱그로운 레시피",
+  "short_name": "싱그로운",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffef8",
+  "theme_color": "#c4dda0",
+  "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}

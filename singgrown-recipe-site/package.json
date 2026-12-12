@@ -1,0 +1,6 @@
+{
+  "name": "singgrown-recipe",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
